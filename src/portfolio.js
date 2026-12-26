@@ -216,7 +216,11 @@ const workExperiences = {
       team: "LinkedIn Business Platform",
       companylogo: require("./assets/images/LinkedIn_logo_initials.png"),
       date: "March 2026 – Present",
-      descBullets: ["TBD"]
+      descBullets: [
+        "Managed the onboarding of 4 pilot products on the LBP platform, configuring offers, pricing rules, renewalbehavior, order forms, CRM, and product registration across multiple services. Created reusable onboarding documentation to streamline future launches and accelerate time to market",
+        "Led end-to-end development of a sales platform that helps representatives identify eligible customer offers, configure discounts and offer combinations, obtain required approvals, and generate quotes. Built React frontend features and integrated mid-tier and backend services using gRPC and Rest.li APIs. Supported a gradual migration from legacy Scala/Backbone components to TypeScript/React. The platform’s pilot launch generated 4 sales opportunities totaling $217K in field bookings.",
+        "Delivered end-to-end features across the self-serve experience, building a plan recap page and contributing to the renewal checkout flow using Ember and MDDUI. Implemented supporting mid-tier/backend services and Kafka-based renewal confirmation publishing, along with cross-service pricing rules and quoting integrations to enforce renewal upsell eligibility and prevent duplicate add-on purchases.", 
+        "Served on the Pricing and Offers production on-call rotation, managing deployments, incident resolution, and service capacity. Improved deployment availability through surge-first rollouts and scaled production infrastructure to support increased traffic."]
     },
     {
       role: "Software Developer",
